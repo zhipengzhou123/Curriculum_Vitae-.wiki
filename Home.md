@@ -39,7 +39,8 @@ ________________________________________
    **Zhipeng Zhou**. 2017. “Constantly Defeated but Undefeatable: the Claim-Making Mechanisms by Doctors in Violence against Them.”  in From “Speak-Out” to “Collective-Action”: Medical Health Industry Cyber Public Opinion Dynamics in China,  edited by Changxi Liu and Shaoxun Hou. Shanghai: Joint Publishing.
 
    Shan Chen, **Zhipeng Zhou**, and Yinming Gao. 2017.  “The Internet Finance in Rural China: Evolution and Implications: ——Evidence from Anhui Province.”  in The Volume of the Excellent Articles: Ten Years’ Retrospect for Village Survey,  edited by Village Survey Project Team, SUFE.  Shanghai University of Finance and Economics Press.
-   *Ranks 1st among more than 240 extraordinary papers, selected from all articles submitted by SUFE students.
+   
+    *Ranks 1st among more than 240 extraordinary papers, selected from all articles submitted by SUFE students.
 
 ### Translations (English to Chinese)
 
