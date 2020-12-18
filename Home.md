@@ -17,7 +17,7 @@ Email: 18210730024@fudan.edu.cn
 ________________________________________
 2018—   	   M.A. Sociology, Fudan University, Shanghai. (expected: June 2021)    GPA:3.81/4.0
                 
-         Thesis: The Dynamics of Objective Social Status and Subjective Class Identification in Transitional China (1995-2017): An Age-Period-Cohort Analysis.
+    Thesis: The Dynamics of Objective Social Status and Subjective Class Identification in Transitional China (1995-2017): An Age-Period-Cohort Analysis.
 
 
 2019.07/08	  Visiting Student. Department of Sociology, The Chinese University of Hong Kong.
@@ -25,7 +25,7 @@ ________________________________________
 
 2014—2018	   B.A. Economic Sociology, Shanghai University of Finance and Economics (SUFE), Shanghai. (**High Distinction**, top 2%)   GPA:3.76/4.0
                 
-          Thesis: Making the Union Work: Social Capital and Union Participants Mobilization in Shenzhen, China.  
+    Thesis: Making the Union Work: Social Capital and Union Participants Mobilization in Shenzhen, China.  
 
 
 ### RESEARCH  INTERESTS
@@ -36,17 +36,23 @@ Social Inequality; Social Stratification and Mobility; Work and Labor; Organizat
 ________________________________________
 ### Book Chapters
 
-   **Zhipeng Zhou**. 2017. “Constantly Defeated but Undefeatable: the Claim-Making Mechanisms by Doctors in Violence against Them.”  in From “Speak-Out” to “Collective-Action”: Medical Health Industry Cyber Public Opinion Dynamics in China,  edited by Changxi Liu and Shaoxun Hou. Shanghai: Joint Publishing.
+  **Zhipeng Zhou**. 2017. “Constantly Defeated but Undefeatable: the Claim-Making Mechanisms by Doctors in Violence against Them.”  in _From “Speak-Out” to “Collective-Action”: Medical Health Industry Cyber Public Opinion Dynamics in China_,  edited by Changxi Liu and Shaoxun Hou. Shanghai: Joint Publishing. [in Chinese]
+https://www.amazon.com/%E4%BB%8E-%E6%B8%90%E5%8F%91%E5%A3%B0-%E5%88%B0-%E6%95%A2%E8%A1%8C%E5%8A%A8-%EF%BC%9A%E5%8C%BB%E7%96%97%E5%8D%AB%E7%94%9F%E8%A1%8C%E4%B8%9A%E7%BD%91%E7%BB%9C%E8%88%86%E6%83%85%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A2015/dp/B06X42FP88#detailBullets_feature_div
 
-   Shan Chen, **Zhipeng Zhou**, and Yinming Gao. 2017.  “The Internet Finance in Rural China: Evolution and Implications: ——Evidence from Anhui Province.”  in The Volume of the Excellent Articles: Ten Years’ Retrospect for Village Survey,  edited by Village Survey Project Team, SUFE.  Shanghai University of Finance and Economics Press.
+
+   Shan Chen, **Zhipeng Zhou**, and Yinming Gao. 2017.  “The Evolution and Implications of Internet Finance in Rural China —— Evidence from Anhui Province.”  in _The Volume of the Excellent Articles: Ten Years’ Retrospect for the Thousand-Village Survey_,  edited by Village Survey Project, SUFE.  Shanghai University of Finance and Economics Press.[in Chinese]
+http://www.sufep.com/books/content.jsp?id=28207&nodeid=650&siteid=11&pubcompanyid=49
    
-    *Ranks 1st among more than 240 extraordinary papers, selected from all articles submitted by SUFE students.
+    ***Ranks 1st among more than 240 extraordinary papers, selected from all articles submitted by SUFE students.
 
 ### Translations (English to Chinese)
 
- **Zhipeng Zhou**, and Zishu Qiu. 2019. “Community Studies Today: Urban Perspectives.” (当代社区研究:基于城市视角) (by Graham Allan and Chris Phillipson,2008, International Journal of Social Research Methodology, Vol.11,No.2.) (in Chinese) Journal of Sociological Studies (2): 189-205.
+ **Zhipeng Zhou**, and Zishu Qiu. 2019. “Community Studies Today: Urban Perspectives.” (当代社区研究:基于城市视角) (by Graham Allan and Chris Phillipson,2008, International Journal of Social Research Methodology, Vol.11,No.2.), _Journal of Sociological Studies_ (2): 189-205.[in Chinese]
+https://www.ssap.com.cn/c/2019-10-10/1081336.shtml
 
-**Zhipeng Zhou**, and Bing Wang. 2020. “Computational Social Science and Social Computing.” (计算社会科学与社会计算) (by Winter Mason, Jennifer W.Vaughan, and Hanna Wallach, 2014, Machine Learning, Vol.95.) (in Chinese) Journal of Sociological Studies (3): 187-192. Edited by Shu, Xiaoling.
+**Zhipeng Zhou**, and Bing Wang. 2020. “Computational Social Science and Social Computing.” (计算社会科学与社会计算) (by Winter Mason, Jennifer W.Vaughan, and Hanna Wallach, 2014, Machine Learning, Vol.95.), _Journal of Sociological Studies_ (3): 187-192. Edited by Shu, Xiaoling.[in Chinese]
+https://www.amazon.cn/dp/B08DNS4QH1
+
 
 ###  Work in Progress
 
@@ -57,15 +63,15 @@ ________________________________________
 ### CONFERENCE PRESENTATIONS
 _____________________________________
 2020. 	“The Dynamics of Objective Social Status and Subjective Class Identification in Transitional China (1995-2017): An Age-Period-Cohort Analysis,” 
-        Chinese Sociological Association Annual Meeting. September 13, Zoom-Meeting.
+        _Chinese Sociological Association Annual Meeting_. September 13, Zoom-Meeting.
 
-2019. 	“Efficiency Logic or Legitimacy Logic: An Institutional Perspective on Solidarity Group and Grass Roots Unions’ Performance,” Shanghai 
-        Sociological Association Annual Meeting. November 3, Shanghai, China.
+2019. 	“Efficiency Logic or Legitimacy Logic: An Institutional Perspective on Solidarity Group and Grass Roots Unions’ Performance,” _Shanghai_
+        _Sociological Association Annual Meeting_. November 3, Shanghai, China.
            
-           *** Outstanding Paper Award**
+           *** **Outstanding Paper Award****
 
-2017. 	“It’s Horizontal, Not Hierarchical, Needs Matter: Disclosing Work Motivation of Campus Logistic Workers,” Chinese Sociological Association 
-        Annual Meeting, Shanghai. July 15, Shanghai China.
+2017. 	“It’s Horizontal, Not Hierarchical, Needs Matter: Disclosing Work Motivation of Campus Logistic Workers,” _Chinese Sociological Association_
+        _Annual Meeting_, Shanghai. July 15, Shanghai China.
 
 ###  HONORS AND AWARDS
 ________________________________________
@@ -92,18 +98,17 @@ ________________________________________
 
 ### FELLOWSHIP AND GRANTS 
 ________________________________________
-2020	         Graduate Winter Research Program, School of Social Development and Public Policy，Fudan University. (¥760), (A Rank; top 5%), ### Principal Investigator.
+2020	         Graduate Winter Research Program, School of Social Development and Public Policy，Fudan University. (¥760), (A Rank; top 5%), **Principal Investigator**.
                  
-                 Project: Urbanization or Gentrification? Housing Inequality and Community Governance in a Global City—Evidence from Shanghai, China.
+     Project: Urbanization or Gentrification? Housing Inequality and Community Governance in a Global City —— Evidence from Shanghai, China.
   
-2018     	 Undergraduate Innovative Research Program, SUFE. (¥10000, approved by the Ministry of Education level, top 5%), ### Principal Investigator.
+2018     	 Undergraduate Innovative Research Program, SUFE. (¥10000, approved by _the Ministry of Education level_, top 5%), **Principal Investigator.**
                  
-                 Project: Divergent College Student Associations with Convergent Ending: an Interpretation from Organizational New-institutionalism 
-                 Perspective. 
+     Project: Divergent University Student Associations with Convergent Ending: an Interpretation from Organizational New-institutionalism Perspective. 
 
-2017	         Undergraduate Innovative Research Program, SUFE. (¥10000, approved by Ministry of Education level and ended with Excellent Award, top 2%),###  Principal Investigator.
+2017	         Undergraduate Innovative Research Program, SUFE. (¥10000, approved by _the Ministry of Education level_ and ended with **Excellent Award**, top 2%), **Principal Investigator**.
                  
-                 Project: Serving the Logistic Workers in University Campus: an Ethnographic Study.
+     Project: Serving the Logistic Workers in University Campus: an Ethnographic Study.
 
 ### SURVEY AND RESEARCH
 ________________________________________
@@ -142,7 +147,7 @@ ________________________________________
 
 2014—2017.   	Volunteer, Shunfeng Public Welfare Foundation, Sponsor: SF EXPRESS Company, China.
                       
-                   * **Excellent Volunteer, 2016.**
+                   **Excellent Volunteer, 2016.**
 
 ### OTHER QULIFICATIONS AND SKILLS   
 ________________________________________
