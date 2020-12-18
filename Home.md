@@ -123,11 +123,11 @@ ________________________________________
 ________________________________________
 2018.07.        The 7th Summer Program in Applied Social Science Research Methodology.
           
-                Co-organized by School of Sociology, Shanghai University, and Center for Applied Social and Economic Research, HKUST. Shanghai, China.
+    Co-organized by School of Sociology, Shanghai University, and Center for Applied Social and Economic Research, HKUST. Shanghai, China.
 
 2017.07.   	The 4th Summer Workshop for Sociological Theory and Methodology.  
                 
-                Organized by School of Sociology, Nanjing University. Nanjing, China.
+    Organized by School of Sociology, Nanjing University. Nanjing, China.
 
 ### TEACHING EXPERIENCES  
 ________________________________________
@@ -149,7 +149,7 @@ ________________________________________
                       
                    **Excellent Volunteer, 2016.**
 
-### OTHER QULIFICATIONS AND SKILLS   
+### OTHER QUALIFICATIONS AND SKILLS   
 ________________________________________
  Languages: Chinese(Mandarin,native), English (fluent,TOEFL：109).
 
