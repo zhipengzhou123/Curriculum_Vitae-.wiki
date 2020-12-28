@@ -30,13 +30,13 @@ ________________________________________
 
 ### RESEARCH  INTERESTS
 ___________________________________
-Social Inequality; Social Stratification and Mobility; Work and Labor; Organizational Sociology; Political Sociology; Quantitative Methodology 
+Social Inequality; Social Stratification and Mobility; Work and Labor; Organizational Sociology; Political Sociology; Quantitative Methods 
 		
 ### PUBLICATIONS
 ________________________________________
 ### Book Chapters
 
-  **Zhipeng Zhou**. 2017. “Constantly Defeated but Undefeatable: the Claim-Making Mechanisms by Doctors in Violence against Them.”  in _From “Speak-Out” to “Collective-Action”: Medical Health Industry Cyber Public Opinion Dynamics in China_,  edited by Changxi Liu and Shaoxun Hou. Shanghai: Joint Publishing. [in Chinese]
+  **Zhipeng Zhou**. 2017. “Constantly Defeated but Undefeatable: the Claims-Making Mechanisms by Doctors in Violence against Them.”  in _From “Speak-Out” to “Collective-Action”: Medical Health Industry Cyber Public Opinion Dynamics in China_,  edited by Changxi Liu and Shaoxun Hou. Shanghai: Joint Publishing. [in Chinese]
 https://www.amazon.com/%E4%BB%8E-%E6%B8%90%E5%8F%91%E5%A3%B0-%E5%88%B0-%E6%95%A2%E8%A1%8C%E5%8A%A8-%EF%BC%9A%E5%8C%BB%E7%96%97%E5%8D%AB%E7%94%9F%E8%A1%8C%E4%B8%9A%E7%BD%91%E7%BB%9C%E8%88%86%E6%83%85%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A2015/dp/B06X42FP88#detailBullets_feature_div
 
 
@@ -78,11 +78,11 @@ ________________________________________
 
 2019             Distinguished Paper Award, Annual Meeting of the Shanghai Sociological Association.
 
-2018             Award for Outstanding Undergraduates, SUFE. (top 3%)
+2018             Graduate Scholarship, 1st Rank, Fudan University. (2018 & 2019 & 2020) (¥:3600)
 
 2018             Excellent Thesis for the 2018 Undergraduates. SUFE. (top 2%)
 
-2018             Graduate Scholarship, 1st Rank, Fudan University. (2018 & 2019 & 2020) (¥:3600)
+2018             Award for Outstanding Undergraduates, SUFE. (top 3%)
 
 2017             National Scholarship for Undergraduate Student, SUFE. (top 1%). (¥:8000)
 
@@ -108,16 +108,16 @@ ________________________________________
 
 2017	         Undergraduate Innovative Research Program, SUFE. (¥10000, approved by _the Ministry of Education level_ and ended with **Excellent Award**, top 2%), **Principal Investigator**.
                  
-     Project: Serving the Logistic Workers in University Campus: an Ethnographic Study.
+     Project: Serving the Campus Services Workers: an Ethnographic Study.
 
 ### SURVEY AND RESEARCH
 ________________________________________
 
-2019—            Executive Investigator & Interviewer for Shanghai Community Survey (SCS) (directed by Prof. Xin Liu). Department of Sociology, Fudan University.
+2019—           Executive Investigator & Interviewer for Shanghai Community Survey (SCS) (directed by Prof. Xin Liu). Department of Sociology, Fudan University.
 
-2016—2017	Research Assistant for Professor Yihui Su, “Chinese Social Psychology Dynamics Research Project”, Department of Economic Sociology, SUFE.
+2016—2017	Research Assistant for Professor Yihui Su, “Chinese Social Psychology Dynamics" Research Project, Department of Economic Sociology, SUFE.
 			
-2015—2016	Research Assistant for Professor Changxi Liu, “Medical Health Industry Cyber Public Opinion Dynamics in China” Research Project, Department of Economic Sociology, SUFE.
+2015—2016	Research Assistant for Professor Changxi Liu, “The Dynamics of the Cyber Public Opinion in Medical Health Industry in China” Research Project, Department of Economic Sociology, SUFE.
 
 ### PROFESSIONAL DEVELOPMENT
 ________________________________________
@@ -153,6 +153,6 @@ ________________________________________
 ________________________________________
  Languages: Chinese(Mandarin,native), English (fluent,TOEFL：109).
 
- Software: STATA, SPSS, SAS, R.
+ Software: STATA, R, SPSS, SAS.
 
  Hobbies: Swimming & Basketball. 
